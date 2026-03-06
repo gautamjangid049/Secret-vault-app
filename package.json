@@ -1,0 +1,28 @@
+{
+  "name": "secret-vault-app",
+  "version": "1.0.0",
+  "description": "Secret vault app for encrypted photos and videos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gautamjangid049/Secret-vault-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gautamjangid049/Secret-vault-app/issues"
+  },
+  "homepage": "https://github.com/gautamjangid049/Secret-vault-app#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "helmet": "^8.1.0",
+    "morgan": "^1.10.1",
+    "multer": "^2.1.1"
+  }
+}

@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0f1222;
+  color: #f4f6ff;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+.container {
+  width: min(1100px, 92vw);
+  margin: 2rem auto 3rem;
+}
+
+.header {
+  margin-bottom: 1.25rem;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+.subtitle {
+  color: #afb7e4;
+  margin-top: 0.35rem;
+}
+
+.status {
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.status.error {
+  background: #3a0e1f;
+  color: #ffc5d2;
+  border: 1px solid #7b1f3b;
+}
+
+.status.success {
+  background: #103525;
+  color: #b8f3d3;
+  border: 1px solid #1f724f;
+}
+
+.card {
+  background: #1b1f39;
+  border: 1px solid #30365f;
+  border-radius: 14px;
+  padding: 1.2rem;
+}
+
+.form {
+  display: grid;
+  gap: 0.7rem;
+  max-width: 380px;
+}
+
+.upload-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+label {
+  font-size: 0.92rem;
+  color: #c6cefc;
+}
+
+input[type="password"],
+input[type="file"] {
+  width: 100%;
+  padding: 0.65rem 0.7rem;
+  border-radius: 10px;
+  border: 1px solid #3d4272;
+  background: #111428;
+  color: #eef1ff;
+}
+
+button {
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  border: 0;
+  background: #5b79ff;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4b67e0;
+}
+
+button.secondary {
+  background: #323a68;
+}
+
+button.delete {
+  background: #743149;
+}
+
+.vault-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.gallery {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+
+.media-card {
+  background: #121732;
+  border: 1px solid #2f3768;
+  border-radius: 12px;
+  padding: 0.6rem;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.media-card img,
+.media-card video {
+  width: 100%;
+  border-radius: 8px;
+  max-height: 180px;
+  object-fit: cover;
+  background: #090b17;
+}
+
+.meta {
+  font-size: 0.8rem;
+  color: #b5beee;
+  word-break: break-word;
+}
+
+.hidden {
+  display: none;
+}

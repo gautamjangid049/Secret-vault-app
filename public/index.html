@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Secret Vault</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Secret Vault</h1>
+        <p class="subtitle">Encrypted private photos and videos</p>
+      </header>
+
+      <section id="status" class="status hidden"></section>
+
+      <section id="setup-card" class="card hidden">
+        <h2>Create your vault</h2>
+        <p>Set a master password (minimum 8 characters).</p>
+        <form id="setup-form" class="form">
+          <label for="setup-password">Master password</label>
+          <input id="setup-password" name="password" type="password" minlength="8" required />
+          <button type="submit">Create Vault</button>
+        </form>
+      </section>
+
+      <section id="login-card" class="card hidden">
+        <h2>Unlock your vault</h2>
+        <form id="login-form" class="form">
+          <label for="login-password">Master password</label>
+          <input id="login-password" name="password" type="password" required />
+          <button type="submit">Unlock</button>
+        </form>
+      </section>
+
+      <section id="vault-card" class="card hidden">
+        <div class="vault-header">
+          <h2>Your vault</h2>
+          <button id="logout-btn" class="secondary">Lock Vault</button>
+        </div>
+
+        <form id="upload-form" class="upload-form">
+          <label for="media-files">Add photos/videos</label>
+          <input
+            id="media-files"
+            name="files"
+            type="file"
+            accept="image/*,video/*"
+            multiple
+            required
+          />
+          <button type="submit">Upload</button>
+        </form>
+
+        <div id="gallery" class="gallery"></div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
